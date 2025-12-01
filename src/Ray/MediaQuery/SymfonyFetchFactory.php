@@ -32,6 +32,10 @@ final class SymfonyFetchFactory implements FetchFactoryInterface
     {
         unset($returnType);
 
+        // @todo debugging
+        dump(spl_object_id($this));
+        exit;
+
         foreach ($this->factories as $factory) {
             if ($dbQuery->factory === $factory::class) {
                 return new SymfonyFetch($factory);

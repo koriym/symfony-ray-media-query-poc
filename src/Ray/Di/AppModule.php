@@ -57,5 +57,13 @@ final class AppModule extends AbstractModule
         $fetchFactory = $injector->getInstance(FetchFactoryInterface::class);
         assert($fetchFactory instanceof SymfonyFetchFactory);
         $fetchFactory->setFactories($factories);
+
+        // @todo debugging
+        dump(spl_object_id($injector->getInstance(FetchFactoryInterface::class)));
+        dump(spl_object_id($injector->getInstance(FetchFactoryInterface::class)));
+        dump(spl_object_id($injector->getInstance(FetchFactoryInterface::class)));
+        dump(spl_object_id($injector->getInstance(FetchFactoryInterface::class)));
+        dump(spl_object_id($injector->getInstance(FetchFactoryInterface::class)));
+        dump(spl_object_id($injector->getInstance(FetchFactoryInterface::class)));
     }
 }
